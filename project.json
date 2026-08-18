@@ -1,0 +1,27 @@
+{
+ "title_zh": "纹身之神 · 人物资产选择",
+ "title_vi": "Thần Hình Xăm · Lựa chọn nhân vật",
+ "subtitle_zh": "男主面部 8 选 1；造型与角色按组选择或确认 → 点「确认提交」即可，无需下载",
+ "subtitle_vi": "Chọn 1 trong 8 gương mặt nam chính; chọn hoặc xác nhận theo nhóm → bấm 「Xác nhận gửi」là xong, không cần tải file",
+ "choosers": [
+  {
+   "zh": "Dennis 先生",
+   "vi": "Ngài Dennis"
+  },
+  {
+   "zh": "Bao 先生",
+   "vi": "Ngài Bao"
+  },
+  {
+   "zh": "Long 先生",
+   "vi": "Ngài Long"
+  },
+  {
+   "zh": "Duku 导演",
+   "vi": "Đạo diễn Duku"
+  }
+ ],
+ "export_prefix": "纹身之神_人物选择",
+ "storageKey": "wenshen_sel_v1",
+ "project_id": "wenshen"
+}

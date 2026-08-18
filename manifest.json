@@ -1,0 +1,234 @@
+{
+ "categories": [
+  {
+   "id": "char",
+   "zh": "人物",
+   "vi": "Nhân vật"
+  }
+ ],
+ "groups": [
+  {
+   "id": "mian",
+   "zh": "Minh · 男主面部",
+   "vi": "Minh · Gương mặt nam chính",
+   "category": "char"
+  },
+  {
+   "id": "minh",
+   "zh": "Minh · 校服造型",
+   "vi": "Minh · Tạo hình đồng phục",
+   "category": "char"
+  },
+  {
+   "id": "thao",
+   "zh": "Thảo",
+   "vi": "Thảo",
+   "category": "char"
+  },
+  {
+   "id": "ongnghe",
+   "zh": "Ông Nghê",
+   "vi": "Ông Nghê",
+   "category": "char"
+  },
+  {
+   "id": "pj01",
+   "zh": "青年甲乙",
+   "vi": "Hai thanh niên A & B",
+   "category": "char",
+   "divider": "其他配角 · 每个角色只需点 同意 或 不同意（写理由） / Vai phụ · chỉ cần bấm Đồng ý hoặc Không đồng ý (ghi lý do)"
+  },
+  {
+   "id": "pj02",
+   "zh": "撞到主角的男生",
+   "vi": "Nam sinh va vào nam chính",
+   "category": "char"
+  },
+  {
+   "id": "pj03",
+   "zh": "学生群演",
+   "vi": "Học sinh quần chúng",
+   "category": "char"
+  },
+  {
+   "id": "pj04",
+   "zh": "学生群演男",
+   "vi": "Học sinh nam quần chúng",
+   "category": "char"
+  }
+ ],
+ "items": [
+  {
+   "n": 1,
+   "name": "面部-1",
+   "file": "img-01.jpg",
+   "w": 1280,
+   "h": 1707,
+   "group": "mian",
+   "category": "char"
+  },
+  {
+   "n": 2,
+   "name": "面部-2",
+   "file": "img-02.jpg",
+   "w": 1086,
+   "h": 1448,
+   "group": "mian",
+   "category": "char"
+  },
+  {
+   "n": 3,
+   "name": "面部-3",
+   "file": "img-03.jpg",
+   "w": 1086,
+   "h": 1448,
+   "group": "mian",
+   "category": "char"
+  },
+  {
+   "n": 4,
+   "name": "面部-4",
+   "file": "img-04.jpg",
+   "w": 1086,
+   "h": 1448,
+   "group": "mian",
+   "category": "char"
+  },
+  {
+   "n": 5,
+   "name": "面部-5",
+   "file": "img-05.jpg",
+   "w": 1086,
+   "h": 1448,
+   "group": "mian",
+   "category": "char"
+  },
+  {
+   "n": 6,
+   "name": "面部-6",
+   "file": "img-06.jpg",
+   "w": 1086,
+   "h": 1448,
+   "group": "mian",
+   "category": "char"
+  },
+  {
+   "n": 7,
+   "name": "面部-7",
+   "file": "img-07.jpg",
+   "w": 1086,
+   "h": 1448,
+   "group": "mian",
+   "category": "char"
+  },
+  {
+   "n": 8,
+   "name": "面部-8",
+   "file": "img-08.jpg",
+   "w": 1086,
+   "h": 1448,
+   "group": "mian",
+   "category": "char"
+  },
+  {
+   "n": 9,
+   "name": "Minh-校服常态",
+   "file": "img-09.jpg",
+   "w": 1280,
+   "h": 720,
+   "group": "minh",
+   "category": "char",
+   "izh": "Minh · 高中校服常态",
+   "ivi": "Minh · Đồng phục cấp 3 thường ngày"
+  },
+  {
+   "n": 10,
+   "name": "Minh-校服短袖",
+   "file": "img-10.jpg",
+   "w": 1280,
+   "h": 720,
+   "group": "minh",
+   "category": "char",
+   "izh": "Minh · 高中校服（短袖）",
+   "ivi": "Minh · Đồng phục cấp 3 (tay ngắn)"
+  },
+  {
+   "n": 11,
+   "name": "Minh-露纹身",
+   "file": "img-11.jpg",
+   "w": 1280,
+   "h": 720,
+   "group": "minh",
+   "category": "char",
+   "izh": "Minh · 短袖露出纹身",
+   "ivi": "Minh · Tay ngắn lộ hình xăm"
+  },
+  {
+   "n": 12,
+   "name": "Thảo-教师服装",
+   "file": "img-12.jpg",
+   "w": 1280,
+   "h": 720,
+   "group": "thao",
+   "category": "char",
+   "izh": "Thảo · 教师服装",
+   "ivi": "Thảo · Trang phục giáo viên"
+  },
+  {
+   "n": 13,
+   "name": "Thảo-常服",
+   "file": "img-13.jpg",
+   "w": 1280,
+   "h": 720,
+   "group": "thao",
+   "category": "char",
+   "izh": "Thảo · 常服",
+   "ivi": "Thảo · Thường phục"
+  },
+  {
+   "n": 14,
+   "name": "Ông Nghê",
+   "file": "img-14.jpg",
+   "w": 1280,
+   "h": 714,
+   "group": "ongnghe",
+   "category": "char"
+  },
+  {
+   "n": 15,
+   "name": "青年甲乙",
+   "file": "img-15.jpg",
+   "w": 1280,
+   "h": 720,
+   "group": "pj01",
+   "category": "char"
+  },
+  {
+   "n": 16,
+   "name": "撞到主角的男生",
+   "file": "img-16.jpg",
+   "w": 1280,
+   "h": 720,
+   "group": "pj02",
+   "category": "char"
+  },
+  {
+   "n": 17,
+   "name": "学生群演",
+   "file": "img-17.jpg",
+   "w": 1147,
+   "h": 1280,
+   "group": "pj03",
+   "category": "char"
+  },
+  {
+   "n": 18,
+   "name": "学生群演男",
+   "file": "img-18.jpg",
+   "w": 1111,
+   "h": 1280,
+   "group": "pj04",
+   "category": "char"
+  }
+ ]
+}
